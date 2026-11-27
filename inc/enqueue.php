@@ -148,7 +148,6 @@ function safetunnels_script_data() {
 		'nonce'         => wp_create_nonce( 'wp_rest' ),
 		'apiBase'       => esc_url_raw( untrailingslashit( safetunnels_opt( 'api_base_url' ) ) ),
 		'useProxy'      => (bool) safetunnels_opt( 'use_api_proxy' ),
-		'apkUrl'        => safetunnels_apk_url(),
 		'apkPackage'    => safetunnels_opt( 'apk_package' ),
 		'defaultPeriod' => safetunnels_default_period(),
 		'plans'         => $plans,

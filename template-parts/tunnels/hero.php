@@ -42,7 +42,7 @@ $st_heading_tag = isset( $args['h1'] ) && ! $args['h1'] ? 'h2' : 'h1';
 				</p>
 
 				<div class="hero-ctas">
-					<a class="btn-main btn-play" href="<?php echo esc_url( safetunnels_opt( 'google_play_url' ) ); ?>" target="_blank" rel="noopener"
+					<a class="btn-main btn-play" href="<?php echo esc_url( safetunnels_google_play_url() ); ?>" target="_blank" rel="noopener"
 						<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Google Play' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
 						<img src="<?php echo esc_url( safetunnels_asset( 'img/google-play.svg' ) ); ?>" width="24" height="24" alt="" /> <?php esc_html_e( 'Download from Google Play', 'safetunnels' ); ?>
 					</a>

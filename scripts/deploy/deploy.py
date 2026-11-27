@@ -120,10 +120,12 @@ def purge_cache(app_url):
     zone = required('CLOUDFLARE_ZONE_ID')
     # Purge only URLs belonging to this app, preserving other sites in the zone.
     paths = ['', '/tunnels/', '/tunnels/privacy/', '/tunnels/terms/', '/tunnels/support/', '/tunnels/contact/', '/tunnels/faq/', '/tunnels/pricing/', '/tunnels/download/', '/tunnels/iranian-apps/', '/tunnels/refund-policy/', '/tunnels/cookie-policy/', '/studio/', '/peeko/', '/peeko/privacy/', '/blog/']
+    # Drop any cached copy of the retired download during the theme rollout.
+    paths.append('/wp-content/themes/safetunnels/assets/downloads/safetunnels.apk')
     for attempt in range(3):
         try:
             cloudflare('POST', f'zones/{zone}/purge_cache', {'files': [app_url.rstrip('/') + path if path else app_url.rstrip('/') + '/' for path in paths]})
-            print('Cloudflare application page cache purged.')
+            print('Cloudflare application cache purged.')
             return
         except RuntimeError:
             if attempt == 2:

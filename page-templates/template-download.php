@@ -22,22 +22,14 @@ get_header();
 				__( 'Download %s for Android', 'safetunnels' ),
 				safetunnels_opt( 'app_name' )
 			),
-			'subtitle' => __( 'Get it from Google Play, or download the APK directly. Free plan, unlimited bandwidth for supported apps, no account and no credit card.', 'safetunnels' ),
+			'subtitle' => __( 'Install SafeTunnels from Google Play. Free plan, unlimited bandwidth for supported apps, no account and no credit card.', 'safetunnels' ),
 			'actions'  => array(
 				array(
 					'class'    => 'btn-main btn-play',
 					'image'    => safetunnels_asset( 'img/google-play.svg' ),
 					'label'    => __( 'Download from Google Play', 'safetunnels' ),
-					'url'      => safetunnels_opt( 'google_play_url' ),
+					'url'      => safetunnels_google_play_url(),
 					'external' => true,
-					'package'  => safetunnels_opt( 'apk_package' ),
-				),
-				array(
-					'class'    => 'btn-ghost',
-					'icon'     => 'ti-download',
-					'label'    => __( 'Download APK Directly', 'safetunnels' ),
-					'url'      => safetunnels_apk_url(),
-					'download' => true,
 					'package'  => safetunnels_opt( 'apk_package' ),
 				),
 			),
@@ -52,22 +44,22 @@ get_header();
 		<div class="inner">
 			<?php
 			safetunnels_section_head(
-				__( 'Installing the APK', 'safetunnels' ),
+				__( 'Installing SafeTunnels', 'safetunnels' ),
 				esc_html__( 'What Android will ask you', 'safetunnels' ),
-				esc_html__( 'Sideloading an APK is normal — here is exactly what happens, step by step.', 'safetunnels' )
+				esc_html__( 'Install from Google Play and approve the VPN permission when you first connect.', 'safetunnels' )
 			);
 			?>
 
 			<div class="why-grid">
 				<div class="why-card">
 					<div class="why-ico"><?php safetunnels_icon( 'ti-file-download' ); ?></div>
-					<h3><?php esc_html_e( '1 · Allow the download', 'safetunnels' ); ?></h3>
-					<p><?php esc_html_e( 'Your browser may warn that APK files can be harmful. That warning appears for every APK; confirm the download to continue.', 'safetunnels' ); ?></p>
+					<h3><?php esc_html_e( '1 · Install from Google Play', 'safetunnels' ); ?></h3>
+					<p><?php esc_html_e( 'Open the SafeTunnels listing in Google Play and tap Install.', 'safetunnels' ); ?></p>
 				</div>
 				<div class="why-card">
 					<div class="why-ico"><?php safetunnels_icon( 'ti-settings-check' ); ?></div>
-					<h3><?php esc_html_e( '2 · Allow this source', 'safetunnels' ); ?></h3>
-					<p><?php esc_html_e( 'Android asks permission to install apps from your browser. Enable it once — it applies only to that browser.', 'safetunnels' ); ?></p>
+					<h3><?php esc_html_e( '2 · Open SafeTunnels', 'safetunnels' ); ?></h3>
+					<p><?php esc_html_e( 'Open the app and choose whether to create or restore an account.', 'safetunnels' ); ?></p>
 				</div>
 				<div class="why-card">
 					<div class="why-ico"><?php safetunnels_icon( 'ti-shield-lock' ); ?></div>

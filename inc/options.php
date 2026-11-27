@@ -166,13 +166,9 @@ function safetunnels_customize_register( $wp_customize ) {
 	);
 
 	$download = array(
-		'apk_url'         => array( __( 'Direct APK URL', 'safetunnels' ), 'url' ),
 		'apk_package'     => array( __( 'Android package name', 'safetunnels' ), 'text' ),
-		'apk_version'     => array( __( 'APK version (optional)', 'safetunnels' ), 'text' ),
-		'apk_size'        => array( __( 'APK size, e.g. 24 MB (optional)', 'safetunnels' ), 'text' ),
+		'apk_version'     => array( __( 'Android app version (optional)', 'safetunnels' ), 'text' ),
 		'min_android'     => array( __( 'Minimum Android version', 'safetunnels' ), 'text' ),
-		'google_play_url' => array( __( 'Google Play URL (optional)', 'safetunnels' ), 'url' ),
-		'app_store_url'   => array( __( 'App Store URL (optional)', 'safetunnels' ), 'url' ),
 	);
 
 	foreach ( $download as $key => $field ) {

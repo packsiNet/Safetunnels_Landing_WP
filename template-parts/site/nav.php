@@ -89,9 +89,9 @@ if ( ! $st_has_blog ) {
 			</a>
 		<?php endif; ?>
 
-		<a class="nav-cta" href="<?php echo esc_url( $st_home ? '#download' : safetunnels_apk_url() ); ?>" <?php if ( ! $st_home ) : ?>download
-			<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Tunnel Network APK' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><?php endif; ?>>
-			<?php safetunnels_icon( 'ti-download' ); ?> <?php esc_html_e( 'Download', 'safetunnels' ); ?>
+		<a class="nav-cta" href="<?php echo esc_url( safetunnels_google_play_url() ); ?>"
+			<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Google Play' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+			<?php safetunnels_icon( 'ti-download' ); ?> <?php esc_html_e( 'Google Play', 'safetunnels' ); ?>
 		</a>
 
 		<button type="button" class="nav-burger" id="st-nav-burger" aria-expanded="false" aria-controls="st-nav-drawer" aria-label="<?php esc_attr_e( 'Open menu', 'safetunnels' ); ?>">
@@ -111,9 +111,9 @@ if ( ! $st_has_blog ) {
 		<a href="<?php echo esc_url( safetunnels_page_url( 'support' ) ); ?>"><?php safetunnels_icon( 'ti-headset' ); ?> <?php esc_html_e( 'Support', 'safetunnels' ); ?></a>
 		<?php endif; ?>
 
-		<a class="st-drawer-cta" href="<?php echo esc_url( $st_home ? '#download' : safetunnels_apk_url() ); ?>" <?php if ( ! $st_home ) : ?>download
-			<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Tunnel Network APK' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><?php endif; ?>>
-			<?php safetunnels_icon( 'ti-download' ); ?> <?php esc_html_e( 'Download for Android', 'safetunnels' ); ?>
+		<a class="st-drawer-cta" href="<?php echo esc_url( safetunnels_google_play_url() ); ?>"
+			<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Google Play' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+			<?php safetunnels_icon( 'ti-download' ); ?> <?php esc_html_e( 'Get it on Google Play', 'safetunnels' ); ?>
 		</a>
 	</div>
 </div>

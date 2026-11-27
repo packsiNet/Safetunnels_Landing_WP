@@ -37,9 +37,9 @@ get_header();
 				array(
 					'class'    => 'btn-main',
 					'icon'     => 'ti-download',
-					'label'    => __( 'Get the app', 'safetunnels' ),
-					'url'      => safetunnels_apk_url(),
-					'download' => true,
+					'label'    => __( 'Get it on Google Play', 'safetunnels' ),
+					'url'      => safetunnels_google_play_url(),
+					'external' => true,
 					'package'  => safetunnels_opt( 'apk_package' ),
 				),
 			),

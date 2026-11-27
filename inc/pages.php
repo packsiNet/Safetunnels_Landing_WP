@@ -47,7 +47,7 @@ function safetunnels_page_registry() {
 			'slug'     => 'download',
 			'template' => 'page-templates/template-download.php',
 			'nav'      => true,
-			'desc'     => 'Download SafeTunnels for Android — direct APK or Google Play. Android 8.0 and later, free plan with unlimited bandwidth, no credit card required.',
+			'desc'     => 'Download SafeTunnels for Android — available on Google Play. Android 8.0 and later, free plan with unlimited bandwidth, no credit card required.',
 		),
 		'pricing'        => array(
 			'title'    => 'Pricing',

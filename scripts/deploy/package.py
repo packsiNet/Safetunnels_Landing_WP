@@ -23,7 +23,7 @@ def package(root, output, revision):
     output.parent.mkdir(parents=True, exist_ok=True)
     with tarfile.open(output, 'w:gz') as archive:
         for path in sorted(paths):
-            if path.name == '.gitkeep':
+            if path.name == '.gitkeep' or path.suffix.lower() == '.apk':
                 continue
             if path.is_symlink() or any(part.startswith('.') for part in path.relative_to(root).parts):
                 raise ValueError(f'Unexpected hidden file or symlink in theme: {path}')

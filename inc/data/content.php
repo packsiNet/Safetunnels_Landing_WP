@@ -137,8 +137,8 @@ function safetunnels_device_content() {
 		'req'   => safetunnels_opt( 'min_android' ),
 		'steps' => array(
 			array(
-				'title' => __( 'Download the APK directly', 'safetunnels' ),
-				'sub'   => __( 'No Play Store required — or install via Google Play', 'safetunnels' ),
+				'title' => __( 'Install from Google Play', 'safetunnels' ),
+				'sub'   => __( 'Open the SafeTunnels listing and tap Install', 'safetunnels' ),
 			),
 			array(
 				'title' => __( 'Open the app and sign in', 'safetunnels' ),

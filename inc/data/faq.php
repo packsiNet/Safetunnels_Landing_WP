@@ -44,7 +44,7 @@ function safetunnels_faq_categories() {
 				),
 				array(
 					'q' => 'What platforms is SafeTunnels available on?',
-					'a' => 'SafeTunnels is currently available for Android 8.0 and later, distributed as a direct APK download and through Google Play.',
+					'a' => 'SafeTunnels is currently available for Android 8.0 and later, available exclusively on Google Play.',
 				),
 			),
 		),

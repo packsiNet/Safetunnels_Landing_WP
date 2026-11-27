@@ -53,9 +53,9 @@ $st_columns = array(
 			<p class="st-footer-tag">
 				<?php esc_html_e( 'Every Iranian app, from anywhere in the world. Only Iranian traffic goes through the tunnel — everything else uses your normal connection.', 'safetunnels' ); ?>
 			</p>
-			<a class="st-footer-dl" href="<?php echo esc_url( safetunnels_apk_url() ); ?>" download
-				<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Tunnel Network APK' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
-				<?php safetunnels_icon( 'ti-brand-android' ); ?> <?php esc_html_e( 'Download for Android', 'safetunnels' ); ?>
+			<a class="st-footer-dl" href="<?php echo esc_url( safetunnels_google_play_url() ); ?>"
+				<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Google Play' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+				<?php safetunnels_icon( 'ti-brand-android' ); ?> <?php esc_html_e( 'Get it on Google Play', 'safetunnels' ); ?>
 			</a>
 		</div>
 

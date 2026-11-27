@@ -47,9 +47,9 @@ $st_noads   = safetunnels_noads_plan();
 					<?php endforeach; ?>
 				</div>
 
-				<a class="plan-btn" href="<?php echo esc_url( safetunnels_apk_url() ); ?>" download
-					<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Tunnel Network APK' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
-					<?php esc_html_e( 'Download Free', 'safetunnels' ); ?>
+				<a class="plan-btn" href="<?php echo esc_url( safetunnels_google_play_url() ); ?>"
+					<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Google Play' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+					<?php esc_html_e( 'Get it on Google Play', 'safetunnels' ); ?>
 				</a>
 
 				<button type="button" class="plan-lifetime" data-st-buy="noads">

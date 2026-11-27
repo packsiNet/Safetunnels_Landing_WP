@@ -33,7 +33,7 @@ self-contained WordPress theme with no page-builder or SEO plugin required.
    - Backend & Tracking: the SafeTunnels API base URL (defaults to
      https://core.safetunnels.net). Leave "Proxy API calls through WordPress"
      enabled so the browser never needs a CORS exception on the API.
-   - Download: the direct APK URL and Android package name.
+   - Download: the Android package name used for Google Play links.
    - Pricing & Checkout: each billing period's price and its RevenueCat
      hosted Purchase Link + package id, copied from the RevenueCat
      dashboard's Offerings screen.

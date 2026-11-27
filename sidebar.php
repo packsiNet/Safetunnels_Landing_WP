@@ -11,9 +11,9 @@ defined( 'ABSPATH' ) || exit;
 	<div class="widget glass">
 		<h2 class="widget-title"><?php esc_html_e( 'Get SafeTunnels', 'safetunnels' ); ?></h2>
 		<p><?php esc_html_e( 'Free plan, unlimited bandwidth for supported apps, no account needed.', 'safetunnels' ); ?></p>
-		<a class="legal-btn" href="<?php echo esc_url( safetunnels_apk_url() ); ?>" download
-			<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Tunnel Network APK' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
-			<?php safetunnels_icon( 'ti-download' ); ?> <?php esc_html_e( 'Download for Android', 'safetunnels' ); ?>
+		<a class="legal-btn" href="<?php echo esc_url( safetunnels_google_play_url() ); ?>"
+			<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Google Play' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+			<?php safetunnels_icon( 'ti-download' ); ?> <?php esc_html_e( 'Get it on Google Play', 'safetunnels' ); ?>
 		</a>
 	</div>
 

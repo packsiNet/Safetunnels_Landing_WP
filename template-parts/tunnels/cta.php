@@ -17,9 +17,9 @@ defined( 'ABSPATH' ) || exit;
 					<?php esc_html_e( 'Install the app, tap connect, and your Iranian apps work again — free, with no card and no account to create.', 'safetunnels' ); ?>
 				</p>
 				<div class="hero-ctas">
-					<a class="btn-main" href="<?php echo esc_url( safetunnels_apk_url() ); ?>" download
-						<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Tunnel Network APK' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
-						<?php safetunnels_icon( 'ti-download' ); ?> <?php esc_html_e( 'Download for Android', 'safetunnels' ); ?>
+					<a class="btn-main" href="<?php echo esc_url( safetunnels_google_play_url() ); ?>"
+						<?php echo safetunnels_track_attrs( safetunnels_opt( 'apk_package' ), 'Google Play' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
+						<?php safetunnels_icon( 'ti-download' ); ?> <?php esc_html_e( 'Get it on Google Play', 'safetunnels' ); ?>
 					</a>
 					<a class="btn-ghost" href="<?php echo esc_url( 'home' === safetunnels_current_page_key() ? '#pricing' : safetunnels_page_url( 'pricing' ) ); ?>">
 						<?php safetunnels_icon( 'ti-crown' ); ?> <?php esc_html_e( 'Compare plans', 'safetunnels' ); ?>

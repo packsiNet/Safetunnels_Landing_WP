@@ -37,13 +37,9 @@ function safetunnels_defaults() {
 		'reviews_ttl'      => 300,
 
 		// ── Download ───────────────────────────────────────────────────
-		'apk_url'          => get_theme_file_uri( 'assets/downloads/safetunnels.apk' ),
 		'apk_package'      => 'net.packsi.tunnels',
 		'apk_version'      => '',
-		'apk_size'         => '',
 		'min_android'      => 'Android 8.0+',
-		'google_play_url'  => 'https://play.google.com/store/apps/details?id=net.packsi.tunnels',
-		'app_store_url'    => '',
 
 		// ── Legal ──────────────────────────────────────────────────────
 		'legal_effective'  => '2026-07-20',
@@ -112,14 +108,9 @@ function safetunnels_asset( $path ) {
 	return get_theme_file_uri( 'assets/' . ltrim( $path, '/' ) );
 }
 
-/**
- * The direct APK download URL, routed through the theme's tracked
- * `/download/` endpoint when tracking is possible.
- *
- * @return string
- */
-function safetunnels_apk_url() {
-	return esc_url( safetunnels_opt( 'apk_url' ) );
+/** Returns the Android app's Google Play listing. */
+function safetunnels_google_play_url() {
+	return 'https://play.google.com/store/apps/details?id=' . rawurlencode( safetunnels_opt( 'apk_package' ) );
 }
 
 /**
@@ -131,6 +122,6 @@ function safetunnels_external_urls() {
 	return array(
 		'google_privacy' => 'https://policies.google.com/privacy',
 		'google_admob'   => 'https://support.google.com/admob/answer/6128543',
-		'play_store'     => 'https://play.google.com/store/apps/details?id=' . safetunnels_opt( 'apk_package' ),
+		'play_store'     => safetunnels_google_play_url(),
 	);
 }
