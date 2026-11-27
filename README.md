@@ -36,9 +36,12 @@ Appearance → SafeTunnels Pages can regenerate missing pages.
 
 ## Direct APK download
 
-Place the release file at `assets/downloads/safetunnels.apk` and commit it before
-pushing to `main`. The deployment package includes files under `assets`, and the
-direct download button points to this file in the deployed theme by default.
+For every new SafeTunnels Android release, replace the existing
+`assets/downloads/safetunnels.apk` with the new signed release APK. Keep the
+filename exactly `safetunnels.apk` and verify the copy matches the release APK.
+Commit the replacement before pushing to `main`. The deployment package includes
+files under `assets`, and the direct download button points to this file in the
+deployed theme by default.
 After deployment, open the direct download button and confirm the APK downloads.
 If **Appearance → Customize → SafeTunnels → Download → Direct APK URL** was
 previously saved, clear that override or set it to the deployed file URL; saved
